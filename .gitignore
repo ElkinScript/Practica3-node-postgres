@@ -1,0 +1,36 @@
+# ============================
+# 📦 Node.js & npm
+# ============================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ============================
+# ⚙️ Environment files
+# ============================
+.env
+!.env.example    # <-- este sí se sube (ejemplo de estructura)
+
+# ============================
+# 🧰 Build / Cache / Coverage
+# ============================
+dist/
+build/
+coverage/
+.cache/
+.tmp/
+
+# ============================
+# 🧑‍💻 IDEs / Editors
+# ============================
+.vscode/
+.idea/
+*.swp
+
+# ============================
+# 💻 Sistema Operativo
+# ============================
+.DS_Store
+Thumbs.db
